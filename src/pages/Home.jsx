@@ -123,7 +123,7 @@ function NavSocialIcon({ label, href, Icon, c }) {
 const CAREER = [
   {
     period: '2026 – Present',
-    company: 'Stealth',
+    company: 'Confidential',
     role: 'Senior Software Engineer',
     location: 'Remote',
     highlight: 'Building backend systems · more to share soon',
@@ -133,14 +133,14 @@ const CAREER = [
     company: 'ALFAN',
     role: 'Lead Engineer',
     location: 'Dubai · Remote',
-    highlight: '10K → 120K+ creators in 18 months · leads 3-engineer squad · CI/CD & Terraform IaC',
+    highlight: '5K → 120K+ creators · lead engineering squad · CI/CD & Terraform IaC',
   },
   {
     period: '2022 – 2024',
     company: 'ALFAN',
     role: 'Senior Software Engineer',
     location: 'Dubai · Remote',
-    highlight: '$1.25M ARR payment system · multi-currency digital wallet · 1K+ daily transactions · −8% txn failures',
+    highlight: '$1.25M ARR payment system · multi currency digital wallet · 1K+ daily transactions · −8% txn failures',
   },
   {
     period: '2020 – 2022',
