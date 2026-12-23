@@ -123,7 +123,7 @@ function NavSocialIcon({ label, href, Icon, c }) {
 const CAREER = [
   {
     period: '2026 – Present',
-    company: 'Stealth',
+    company: 'Confidential',
     role: 'Senior Software Engineer',
     location: 'Remote',
     highlight: 'Building backend systems · more to share soon',
@@ -133,7 +133,7 @@ const CAREER = [
     company: 'ALFAN',
     role: 'Lead Engineer',
     location: 'Dubai · Remote',
-    highlight: '10K → 120K+ creators in 18 months · leads 3-engineer squad · CI/CD & Terraform IaC',
+    highlight: '5K → 120K+ creators · led engineering squad · CI/CD & Terraform IaC',
   },
   {
     period: '2022 – 2024',
@@ -377,7 +377,7 @@ export default function Home() {
               <br />
               <p><span style={{ color: c.accent }}>$ </span><span style={{ color: c.text }}>cat highlights.txt</span></p>
               <p style={{ color: c.textSec }}><span style={{ color: c.green }}>→</span> $1.25M ARR payment system · ALFAN</p>
-              <p style={{ color: c.textSec }}><span style={{ color: c.green }}>→</span> 10K → 120K+ creators · 18 months</p>
+              <p style={{ color: c.textSec }}><span style={{ color: c.green }}>→</span> 5K → 120K+ creators </p>
               <p style={{ color: c.textSec }}><span style={{ color: c.green }}>→</span> 2M+ shareable links · Droplr</p>
               <p style={{ color: c.textSec }}><span style={{ color: c.green }}>→</span> −40% API latency · Covideo</p>
               <br />
