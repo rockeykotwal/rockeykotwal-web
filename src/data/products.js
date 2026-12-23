@@ -48,6 +48,33 @@ export const products = [
     ],
   },
   {
+    slug: 'vlog-editor-agent',
+    name: 'Vlog Editor Agent',
+    tagline: 'Raw footage in, finished YouTube vlog out',
+    description:
+      'An open-source AI agent kit that turns your coding agent into a vlog editor. Use Claude Code, Codex or any agent that can run shell commands and look at images. Drop in your footage and get back an edited vlog with titles, chapters and thumbnail frames. Video processing runs on your own machine, and the AI sees only small preview images.',
+    url: 'https://github.com/rockeykotwal/vlog-editor-agent',
+    launchLabel: 'View on GitHub',
+    aiTag: 'AI + Agentic',
+    features: [
+      {
+        title: 'Bring your own AI agent',
+        description:
+          'Works with Claude Code, Codex or another agent that can run shell commands and view images. Clone the repo, run setup, and ask it to edit your video. Built for Mac; Linux mostly works.',
+      },
+      {
+        title: 'A finished edit, not just cuts',
+        description:
+          'A highlight hook, chapter titles, cuts that land between sentences, colour boost, mood music and YouTube-ready loudness, plus title options, description, tags and thumbnail frames.',
+      },
+      {
+        title: 'Your footage stays yours',
+        description:
+          'Rendering and transcription run locally with FFmpeg and Whisper. Raw files are never modified, there are no watermarks, and you can ask for a preview to approve before the final render.',
+      },
+    ],
+  },
+  {
     slug: 'backend-friend',
     name: 'Backend Friend',
     tagline: 'Catch what\'s killing your database before it kills your app',
