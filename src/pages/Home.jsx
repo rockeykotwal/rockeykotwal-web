@@ -122,6 +122,13 @@ function NavSocialIcon({ label, href, Icon, c }) {
 
 const CAREER = [
   {
+    period: '2026 – Present',
+    company: 'Stealth',
+    role: 'Senior Software Engineer',
+    location: 'Remote',
+    highlight: 'Building backend systems · more to share soon',
+  },
+  {
     period: '2024 – 2026',
     company: 'ALFAN',
     role: 'Lead Engineer',
@@ -289,13 +296,10 @@ export default function Home() {
       </nav>
 
       {/* ── STATUS BAR ── */}
-      <div style={{ borderBottom: `1px solid ${theme === 'dark' ? 'rgba(74,222,128,0.12)' : 'rgba(22,163,74,0.12)'}`, background: theme === 'dark' ? 'rgba(74,222,128,0.04)' : 'rgba(22,163,74,0.04)', padding: '9px 32px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10 }}>
-        <span style={{ position: 'relative', display: 'inline-flex', width: 8, height: 8, flexShrink: 0 }}>
-          <span style={{ position: 'absolute', inset: 0, borderRadius: '50%', background: c.green, opacity: 0.5, animation: 'ping 1.5s cubic-bezier(0,0,0.2,1) infinite' }} />
-          <span style={{ position: 'relative', width: 8, height: 8, borderRadius: '50%', background: c.green, display: 'block' }} />
-        </span>
-        <p style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 11, color: c.green, letterSpacing: '0.15em', textTransform: 'uppercase' }}>
-          Open to work
+      <div style={{ borderBottom: `1px solid ${c.borderSubtle}`, background: c.accentGlow, padding: '9px 32px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10 }}>
+        <span style={{ width: 8, height: 8, borderRadius: '50%', background: c.accent, display: 'block', flexShrink: 0 }} />
+        <p style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 11, color: c.accent, letterSpacing: '0.15em', textTransform: 'uppercase' }}>
+          Currently building · not open to work
         </p>
       </div>
 
@@ -369,7 +373,7 @@ export default function Home() {
             </div>
             <div style={{ padding: '28px 28px', fontFamily: 'JetBrains Mono, monospace', fontSize: 13, lineHeight: 2 }}>
               <p><span style={{ color: c.accent }}>$ </span><span style={{ color: c.text }}>whoami</span></p>
-              <p style={{ color: c.textSec }}>lead engineer · payments & fintech · since 2017</p>
+              <p style={{ color: c.textSec }}>senior software engineer · payments & fintech · since 2017</p>
               <br />
               <p><span style={{ color: c.accent }}>$ </span><span style={{ color: c.text }}>cat highlights.txt</span></p>
               <p style={{ color: c.textSec }}><span style={{ color: c.green }}>→</span> $1.25M ARR payment system · ALFAN</p>
@@ -629,7 +633,7 @@ function ProductCard({ product, c }) {
 
 const CONTACT_EMAIL = 'rockeykotwal1995@gmail.com'
 const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY
-const ENGAGEMENTS = ['Full-time', 'Contract', 'Part-time']
+const ENGAGEMENTS = ['Contract', 'Part-time']
 
 function IdeaCard({ c }) {
   const [mode, setMode] = useState('idea')
@@ -756,7 +760,7 @@ function IdeaCard({ c }) {
       </h3>
       <p style={{ fontSize: 14, color: c.textSec, lineHeight: 1.6, marginBottom: 20 }}>
         {isWork
-          ? 'Backend, payments, distributed systems tell me the shape of the role and I\'ll get back to you.'
+          ? 'Backend, payments, distributed systems tell me the shape of the project and I\'ll get back to you.'
           : "If there's something you'd love to see built a tool, a fix, a product pitch it. I read every message."}
       </p>
 
